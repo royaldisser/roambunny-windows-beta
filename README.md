@@ -1,12 +1,16 @@
 <div align="center">
 
-# 🐰 浪浪小兔 · Windows 内测版
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+  <img src="assets/logo-light.png" height="72" alt="浪浪小兔 RoamBunny">
+</picture>
+
+### 浪浪小兔 · Windows 内测版
 
 你的 AI 助手，现在也在桌面上。
 
 [**⬇️ 下载最新内测版**](https://github.com/royaldisser/roambunny-windows-beta/releases/latest) · [官网](https://roambunny.com/cn)
 
-<img src="assets/screenshot.png" width="640" alt="浪浪小兔 Windows 版登录页">
 
 </div>
 
@@ -33,3 +37,15 @@ Windows 设置 → 应用 → 找到 **RoamBunny Beta** → 卸载
 ## 💌 反馈
 
 在浪浪小兔里发 **站内信** 就好，写上 Windows 版本、内测版本号和遇到的情况，附截图更好（记得遮住邮箱，不要发密码或验证码）。
+
+---
+
+<div align="center">
+
+### 🖥️ 工作台预览
+
+<img src="assets/workbench.png" width="820" alt="浪浪小兔 Windows 版工作台">
+
+<sub>工作模式：对话、交付文件与右侧文件区（演示数据）</sub>
+
+</div>
