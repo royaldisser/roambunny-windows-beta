@@ -1,29 +1,35 @@
-# RoamBunny Windows 内测版
+<div align="center">
 
-[下载 1.6.0 Beta 3（Windows x64）](https://github.com/royaldisser/roambunny-windows-beta/releases/tag/v1.6.0-beta.3)
+# 🐰 浪浪小兔 · Windows 内测版
 
-本版供演示和小范围试用。欢迎体验邮箱登录、桌面对话、文件打开与另存为。请用测试资料体验，避免提交敏感信息。
+你的 AI 助手，现在也在桌面上。
 
-## 下载与校验
+[**⬇️ 下载最新内测版**](https://github.com/royaldisser/roambunny-windows-beta/releases/latest) · [官网](https://roambunny.com/cn)
 
-1. 在上方预发布页面的 **Assets** 下，把 `RoamBunny-1.6.0-Beta3-Windows-x64.exe` 和 `SHA256SUMS.txt` 下载到同一文件夹。
-2. 在该文件夹中打开 PowerShell，运行下面的命令。
+<img src="assets/screenshot.png" width="640" alt="浪浪小兔 Windows 版登录页">
 
-```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\RoamBunny-1.6.0-Beta3-Windows-x64.exe
-Get-Content -LiteralPath .\SHA256SUMS.txt
-```
+</div>
 
-核对第一条命令输出的 Hash 与清单中对应文件名前的 64 位值。字母大小写不影响结果。若不一致，请停止安装。
+---
 
-## 安装与卸载
+## 🚀 三步装好
 
-1. 确认下载来源和校验值后，双击安装器。本版未签名，首次打开时 Windows 可能弹出蓝色提示。确认信任本次下载后，可点「更多信息」，再点「仍要运行」。若设备策略禁止运行，请联系管理员。
-2. 按提示安装，在开始菜单打开 **RoamBunny Beta**，使用邮箱和密码登录。内测版使用独立安装目录，不覆盖 1.4 旧版。若已装同名 Beta，请先关闭并卸载该 Beta。
-3. 如需卸载，退出程序，在 Windows 设置的「应用」中找到 RoamBunny Beta，选择「卸载」。
+1. 打开 [最新内测版](https://github.com/royaldisser/roambunny-windows-beta/releases/latest)，在 **Assets** 里下载 `.exe` 安装包
+2. 双击打开。Windows 弹出蓝色提示时，点 **更多信息** → **仍要运行**
+3. 在开始菜单打开 **RoamBunny Beta**，用浪浪小兔的邮箱和密码登录
 
-## 已知限制与反馈
+> 💡 内测版还没有数字签名，所以会有蓝色提示，不影响使用。
 
-- 安装器未签名，系统通知尚未实现。
-- 桌面端第三方登录关闭。页面上的第三方入口仅供官网登录，无法直接登录桌面客户端。
-- 遇到问题，请通过 RoamBunny **站内信**反馈。请注明 Windows 版本、内测版本、操作步骤和看到的现象。截图请遮住邮箱等个人信息，请勿发送密码或验证码。
+## 🗑️ 卸载
+
+Windows 设置 → 应用 → 找到 **RoamBunny Beta** → 卸载
+
+## 🧪 内测须知
+
+- 本仓库只用于发布安装包，不含源代码
+- 系统通知、第三方登录还在开发中
+- 请用测试资料体验，不要提交敏感信息
+
+## 💌 反馈
+
+在浪浪小兔里发 **站内信** 就好，写上 Windows 版本、内测版本号和遇到的情况，附截图更好（记得遮住邮箱，不要发密码或验证码）。
