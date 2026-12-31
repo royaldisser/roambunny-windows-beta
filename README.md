@@ -7,9 +7,9 @@
 
 **浪浪小兔 · Windows 内测版**　—　你的 AI 助手，现在也在桌面上
 
-<img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.6.0_Beta_4-8B5E3C?style=flat-square"> <img src="https://img.shields.io/badge/%E7%B3%BB%E7%BB%9F-Windows_10_%2F_11-3F6E9A?style=flat-square&logo=windows&logoColor=white"> <img src="https://img.shields.io/badge/%E6%9E%B6%E6%9E%84-x64-5B7F5B?style=flat-square"> <img src="https://img.shields.io/badge/%E5%A4%A7%E5%B0%8F-11.4_MB-7A7A7A?style=flat-square">
+<img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.6.0_Beta_5-8B5E3C?style=flat-square"> <img src="https://img.shields.io/badge/%E7%B3%BB%E7%BB%9F-Windows_10_%2F_11-3F6E9A?style=flat-square&logo=windows&logoColor=white"> <img src="https://img.shields.io/badge/%E6%9E%B6%E6%9E%84-x64-5B7F5B?style=flat-square"> <img src="https://img.shields.io/badge/%E5%A4%A7%E5%B0%8F-15.1_MB-7A7A7A?style=flat-square">
 
-<a href="https://github.com/royaldisser/roambunny-windows-beta/releases/download/v1.6.0-beta.4/RoamBunny-1.6.0-Beta4-Windows-x64.exe"><img src="https://img.shields.io/badge/%E2%AC%87_%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%8C%85-C0754D?style=for-the-badge" height="38" alt="下载安装包"></a>
+<a href="https://github.com/royaldisser/roambunny-windows-beta/releases/download/v1.6.0-beta.5/RoamBunny-1.6.0-Beta5-Windows-x64.exe"><img src="https://img.shields.io/badge/%E2%AC%87_%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%8C%85-C0754D?style=for-the-badge" height="38" alt="下载安装包"></a>
 
 💬 桌面对话 · 📎 文件打开与另存 · 🔐 邮箱登录 · ☁️ 对话云端同步
 
@@ -24,7 +24,7 @@
 
 ### 🧪 内测须知
 
-- 🔔 系统通知下一个内测版加入　👤 第三方登录暂未开放　📦 与旧版 1.4 独立安装、互不覆盖
+- 👤 第三方登录暂未开放　📦 与旧版 1.4 独立安装、互不覆盖
 
 ### 🗑️ 卸载
 
@@ -42,6 +42,6 @@ Windows 设置 → 应用 → 找到 **RoamBunny Beta** → 卸载。本仓库�
 
 <img src="assets/workbench.png" width="820" alt="浪浪小兔 Windows 版工作台">
 
-<sub>工作模式：对话、交付文件与右侧文件区（演示数据）</sub>
+<sub>科研布局 · 会话、参考资料、今日安排、便签和定时任务（演示数据）</sub>
 
 </div>
