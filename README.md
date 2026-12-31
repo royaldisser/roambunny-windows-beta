@@ -7,9 +7,9 @@
 
 **浪浪小兔 · Windows 内测版**　—　你的 AI 助手，现在也在桌面上
 
-<img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.6.0_Beta_3-8B5E3C?style=flat-square"> <img src="https://img.shields.io/badge/%E7%B3%BB%E7%BB%9F-Windows_10_%2F_11-3F6E9A?style=flat-square&logo=windows&logoColor=white"> <img src="https://img.shields.io/badge/%E6%9E%B6%E6%9E%84-x64-5B7F5B?style=flat-square"> <img src="https://img.shields.io/badge/%E5%A4%A7%E5%B0%8F-11.2_MB-7A7A7A?style=flat-square">
+<img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.6.0_Beta_4-8B5E3C?style=flat-square"> <img src="https://img.shields.io/badge/%E7%B3%BB%E7%BB%9F-Windows_10_%2F_11-3F6E9A?style=flat-square&logo=windows&logoColor=white"> <img src="https://img.shields.io/badge/%E6%9E%B6%E6%9E%84-x64-5B7F5B?style=flat-square"> <img src="https://img.shields.io/badge/%E5%A4%A7%E5%B0%8F-11.4_MB-7A7A7A?style=flat-square">
 
-<a href="https://github.com/royaldisser/roambunny-windows-beta/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87_%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%8C%85-C0754D?style=for-the-badge" height="38" alt="下载安装包"></a>
+<a href="https://github.com/royaldisser/roambunny-windows-beta/releases/download/v1.6.0-beta.4/RoamBunny-1.6.0-Beta4-Windows-x64.exe"><img src="https://img.shields.io/badge/%E2%AC%87_%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%8C%85-C0754D?style=for-the-badge" height="38" alt="下载安装包"></a>
 
 💬 桌面对话 · 📎 文件打开与另存 · 🔐 邮箱登录 · ☁️ 对话云端同步
 
